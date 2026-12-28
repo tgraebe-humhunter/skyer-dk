@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SKYER – Arkitektur, Teknologi & Miljøakustik</title>
+  <meta name="description" content="SKYER v/ Thomas Græbe – Arkitekt Cand.Arch, Salesforce-konsulent, opfinder og initiativtager til Hum Hunter (humhunter.dk).">
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --surface: #ffffff;
+      --text: #1c2430;
+      --muted: #5a6577;
+      --accent: #1d5b79;
+      --accent-hover: #14435a;
+      --border: #e3e7ed;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    header {
+      background: linear-gradient(135deg, #133b50 0%, #1d5b79 100%);
+      color: #ffffff;
+      padding: 4.5rem 1.5rem 3.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      letter-spacing: 0.12em;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.15rem;
+      opacity: 0.92;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    main {
+      max-width: 960px;
+      margin: -2rem auto 4rem;
+      padding: 0 1.25rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 1.75rem;
+      box-shadow: 0 4px 16px rgba(19, 59, 80, 0.05);
+    }
+
+    .card h2 {
+      font-size: 1.5rem;
+      color: var(--accent);
+      margin-bottom: 1rem;
+      border-bottom: 2px solid var(--bg);
+      padding-bottom: 0.5rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #e6f2f7;
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+      margin-top: 1rem;
+    }
+
+    .item {
+      background: var(--bg);
+      border-radius: 8px;
+      padding: 1.25rem;
+      border: 1px solid var(--border);
+    }
+
+    .item h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.4rem;
+      color: var(--text);
+    }
+
+    .item p {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .highlight-list {
+      margin: 1rem 0 1.25rem 1.25rem;
+      color: var(--text);
+    }
+
+    .highlight-list li {
+      margin-bottom: 0.45rem;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.25rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 0.65rem 1.25rem;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background 0.2s ease;
+    }
+
+    .btn:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--accent);
+      border: 1.5px solid var(--accent);
+    }
+
+    .btn-outline:hover {
+      background: #e6f2f7;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem 3rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2.1rem; }
+      .card { padding: 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>SKYER</h1>
+    <p>Innovation i krydsfeltet mellem arkitektur, softwareudvikling, miljøakustik og praktisk iværksætteri v/ Thomas Græbe</p>
+  </header>
+
+  <main>
+
+    <!-- Hum Hunter / InnoBooster fokussektion -->
+    <section class="card">
+      <span class="badge">Aktuelt forsknings- &amp; udviklingsprojekt</span>
+      <h2>Hum Hunter – Kortlægning af lavfrekvent støj</h2>
+      <p>
+        <strong>Hum Hunter</strong> (<a href="https://www.humhunter.dk" target="_blank" rel="noopener">www.humhunter.dk</a>) er SKYERs centrale R&amp;D-initiativ og en webbaseret platform til objektiv detektion, måling og kortlægning af lavfrekvent, menneskeskabt støj (primært 40–60 Hz) fra industrielle og tekniske anlæg.
+      </p>
+      <ul class="highlight-list">
+        <li><strong>Avanceret signalbehandling (v4.00):</strong> Bygger på rene, rå FFT-værdier med en frekvensopløsning ned til ~1,3 Hz for præcis identifikation af smalbåndede maskintoner – kombineret med GPS, live vejrdata og GDPR-filtrerede lydoptagelser (lavpasfiltreret under 200 Hz).</li>
+        <li><strong>Skalerbar &amp; international rækkevidde:</strong> Platformen er live og opsamler allerede crowdsourcede målinger på tværs af Danmark, Norge, Tyskland og Alperne, herunder felt-tests i dialog med Norsk Forening Mot Støy.</li>
+        <li><strong>Akademisk samarbejde &amp; validering:</strong> Projektet udvikles i tæt samarbejde med vidensinstitutioner – herunder et godkendt projektsamarbejde med <strong>Zealand – Sjællands Erhvervsakademi</strong> (feltmålinger, validering og Working Paper) samt dialog med <strong>Aalborg Universitet (AAU)</strong> om AI-baseret kildesklassificering.</li>
+        <li><strong>Samfundsmæssigt &amp; kommercielt potentiale:</strong> Målet er at skabe et omkostningseffektivt, skalerbart og uafhængigt datagrundlag til gavn for både borgere, kommuner og energisektoren (f.eks. målrettet støjreduktion og dokumentation af faktiske kilder).</li>
+      </ul>
+      <div class="btn-group">
+        <a class="btn" href="https://www.humhunter.dk" target="_blank" rel="noopener">Besøg humhunter.dk</a>
+      </div>
+    </section>
+
+    <!-- Kompetencer & Baggrund -->
+    <section class="card">
+      <h2>Kompetencer &amp; Erfaring</h2>
+      <p>SKYER samler en sjælden kombination af fysisk design, digital teknologi, dataanalyse og jordnær gennemførselskraft:</p>
+      <div class="grid">
+        <div class="item">
+          <h3>Arkitekt, Cand.Arch</h3>
+          <p>Uddannet arkitekt med bred praktisk erfaring fra idé til færdigt byggeri: møbeldesign, 2 helårshuse, 12 ombygninger og 3 sommerhuse.</p>
+        </div>
+        <div class="item">
+          <h3>Salesforce-konsulent</h3>
+          <p>Erfaring med komplekse digitale løsninger, datastruktur, cloud-arkitektur og forretningsudvikling i enterprise-miljøer.</p>
+        </div>
+        <div class="item">
+          <h3>Opfinder (Patent Pending)</h3>
+          <p>Udvikler af ny teknisk løsning til opladerkabel til elbiler – aktuelt med patentansøgning (<em>patent pending</em>).</p>
+        </div>
+        <div class="item">
+          <h3>Selvbygger &amp; Bondemand</h3>
+          <p>Hænderne solidt plantet i jorden på <strong>Æblevig</strong> (<a href="https://www.æblevig.dk" target="_blank" rel="noopener">æblevig.dk</a>), hvor teori omsættes til bæredygtig praksis i hverdagen.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontakt & Links -->
+    <section class="card">
+      <h2>Kontakt &amp; Netværk</h2>
+      <p>Vil du høre mere om Hum Hunter, et fremtidigt forsknings- eller erhvervssamarbejde eller SKYERs øvrige projekter, er du meget velkommen til at tage kontakt.</p>
+      <div class="btn-group">
+        <a class="btn" href="https://www.linkedin.com/in/skyer" target="_blank" rel="noopener">LinkedIn (in/skyer)</a>
+        <a class="btn btn-outline" href="mailto:graebe2000@yahoo.dk">Send en e-mail</a>
+        <a class="btn btn-outline" href="https://www.æblevig.dk" target="_blank" rel="noopener">Besøg æblevig.dk</a>
+        <a class="btn btn-outline" href="https://datacvr.virk.dk/enhed/virksomhed/16937304?fritekst=skyer&sideIndex=0&size=10" target="_blank" rel="noopener">CVR: 16937304 (Virk)</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>
+      &copy; 2026–2027 <strong>SKYER</strong> v/ Thomas Græbe &middot;
+      CVR: <a href="https://datacvr.virk.dk/enhed/virksomhed/16937304?fritekst=skyer&sideIndex=0&size=10" target="_blank" rel="noopener">16937304</a> &middot;
+      <a href="https://www.humhunter.dk" target="_blank" rel="noopener">humhunter.dk</a> &middot;
+      <a href="https://www.linkedin.com/in/skyer" target="_blank" rel="noopener">linkedin.com/in/skyer</a>
+    </p>
+  </footer>
+
+</body>
+</html>
